@@ -70,5 +70,5 @@ python vrp/solver.py vrp/locations.csv true
 The program clusters delivery locations and generates optimized vehicle routes based on distance minimization.
 
 👨‍💻 Author
-Kabi Krishna
+Kabilash
 Python | Optimization | Problem Solving
